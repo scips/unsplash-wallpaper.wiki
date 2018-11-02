@@ -32,6 +32,7 @@ sleep 5
 **~/bin/clean-unsplash.sh**
 
 ```bash
+#!/bin/bash
 find /home/<YOURNAME>/Pictures/wallpapers -type f -mmin +1000 -exec rm {}\;
 ```
 
@@ -39,7 +40,9 @@ find /home/<YOURNAME>/Pictures/wallpapers -type f -mmin +1000 -exec rm {}\;
 
 To set the settings (download path, images sizes,...) simply run this
 
+```bash
 /home/<YOURNAME>/Application/unsplash-wallpaper/cli.js --width 1920 --heigth 1080 -d /home/<YOURNAME>/Pictures/wallpapers/ --save-config
+```
 
 ## The crontab
 
